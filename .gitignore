@@ -1,0 +1,43 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Backups
+*.bak
+*.tmp
+*~
+
+# Node (if added later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build (if added later)
+dist/
+build/
+.cache/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
